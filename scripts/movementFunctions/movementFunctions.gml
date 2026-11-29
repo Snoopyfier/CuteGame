@@ -1,11 +1,11 @@
 function colliding(_x, _y) {
-	for (var i = 0; i < array_length(collidables); i += 1)
+	for (var i = 0; i < array_length(collidable); i += 1)
 	{
-		if place_meeting(_x, _y, collidables[i])
+		if place_meeting(_x, _y, collidable[i])
 		{
 			return 1;
 		}
-		else if i == array_length(collidables) - 1
+		else if i == array_length(collidable) - 1
 		{
 			return 0;
 		}
@@ -41,7 +41,7 @@ function vspe(_speed){
 //OVERALL MOVE
 function move(){
 	//set x speed
-	xspeed += hspe(smulti); xspeed *= calres(); 
+	xspeed += hspe(smulti); xspeed *= resistance;
 	
 	//set y speed
 	yspeed += vspe(jump) + grav;
