@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"movementFunctions",
+  "%Name":"movement",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"movementFunctions",
+  "name":"movement",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",
