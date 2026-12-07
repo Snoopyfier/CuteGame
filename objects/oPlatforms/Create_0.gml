@@ -22,7 +22,13 @@ function call_reflection(yay)
 	{
 		for (var i = 0; i < 400; i += yay){
 			if place_meeting(x, y - i, oHitbox){		
-				draw_sprite_ext(sPlayer,oHitbox.frame, oHitbox.x, oHitbox.y + 224 + i * 2, oHitbox.dir, -1, 0, c_white, 0.4);
+				draw_sprite_ext(
+				sPlayer,
+				oHitbox.frame,
+				oHitbox.x, 
+				oHitbox.y + 224 + i * 2, 
+				oHitbox.dir,
+				-1, 0, c_white, 0.4);
 				return;
 			}
 		}
